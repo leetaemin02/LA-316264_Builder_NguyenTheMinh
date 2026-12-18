@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Car Match – Traffic Puzzle</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="hud-top">
+        <div class="level-nav">
+          <button id="btn-prev" class="icon-btn" title="Màn trước" aria-label="Màn trước">◀</button>
+          <div class="level-info">
+            <div class="level-title" id="level-title">Màn 1</div>
+            <div class="level-subtitle" id="level-subtitle">Đang tải...</div>
+          </div>
+          <button id="btn-next" class="icon-btn" title="Màn sau" aria-label="Màn sau">▶</button>
+        </div>
+        <div class="hud-stats">
+          <span class="pill" id="stat-cars">Xe: 0</span>
+          <span class="pill" id="stat-moves">Bước: 0</span>
+        </div>
+      </header>
+
+      <div class="mechanic-banner" id="mechanic-banner"></div>
+
+      <main class="canvas-wrap">
+        <canvas id="game-canvas"></canvas>
+        <div id="overlay" class="overlay hidden">
+          <div class="overlay-card">
+            <div id="overlay-icon" class="overlay-icon">🏆</div>
+            <h2 id="overlay-title">Hoàn thành!</h2>
+            <p id="overlay-desc"></p>
+            <div class="overlay-actions">
+              <button id="overlay-secondary" class="btn btn-secondary">Chơi lại</button>
+              <button id="overlay-primary" class="btn btn-primary">Màn tiếp theo</button>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <footer class="hud-bottom">
+        <button id="btn-undo" class="action-btn" title="Hoàn tác bước vừa đi">
+          <span class="btn-icon">↩</span>
+          <span class="btn-label">Hoàn tác</span>
+        </button>
+        <button id="btn-restart" class="action-btn" title="Chơi lại màn này">
+          <span class="btn-icon">↻</span>
+          <span class="btn-label">Chơi lại</span>
+        </button>
+        <button id="btn-hint" class="action-btn" title="Gợi ý bước đi từ Solver">
+          <span class="btn-icon">💡</span>
+          <span class="btn-label">Gợi ý</span>
+        </button>
+        <button id="btn-sound" class="action-btn" title="Bật / Tắt âm thanh">
+          <span class="btn-icon" id="sound-icon">🔊</span>
+          <span class="btn-label">Âm thanh</span>
+        </button>
+      </footer>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

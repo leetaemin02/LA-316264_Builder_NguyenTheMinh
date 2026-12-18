@@ -1,0 +1,63 @@
+{
+  "id": "level_03",
+  "name": "Màn 3 · Đường hầm",
+  "subtitle": "Cơ chế mới: Hầm xe nối đuôi",
+  "mechanicHint": "Hầm xe (Tunnel) chứa các xe ẩn bên trong — khi cửa hầm trống, xe mới sẽ tự động chạy ra!",
+  "rows": 7,
+  "cols": 7,
+  "trayCapacity": 7,
+  "walls": [
+    { "row": 0, "col": 0 },
+    { "row": 0, "col": 6 },
+    { "row": 1, "col": 0 },
+    { "row": 1, "col": 1 },
+    { "row": 1, "col": 5 },
+    { "row": 1, "col": 6 },
+    { "row": 2, "col": 0 },
+    { "row": 2, "col": 3 },
+    { "row": 2, "col": 6 },
+    { "row": 3, "col": 0 },
+    { "row": 3, "col": 2 },
+    { "row": 3, "col": 4 },
+    { "row": 3, "col": 3 },
+    { "row": 3, "col": 6 },
+    { "row": 4, "col": 0 },
+    { "row": 4, "col": 2 },
+    { "row": 4, "col": 4 },
+    { "row": 4, "col": 6 },
+    { "row": 5, "col": 0 },
+    { "row": 5, "col": 2 },
+    { "row": 5, "col": 4 },
+    { "row": 5, "col": 6 }
+  ],
+  "crates": [],
+  "tunnels": [
+    { "row": 0, "col": 1, "dir": "right", "queue": ["yellow", "red", "blue"] },
+    { "row": 0, "col": 5, "dir": "left", "queue": ["green", "blue", "red"] }
+  ],
+  "cars": [
+    { "row": 0, "col": 2, "color": "yellow", "facing": "down" },
+    { "row": 0, "col": 3, "color": "blue", "facing": "down" },
+    { "row": 0, "col": 4, "color": "red", "facing": "down" },
+
+    { "row": 1, "col": 2, "color": "green", "facing": "down" },
+    { "row": 1, "col": 3, "color": "yellow", "facing": "down" },
+    { "row": 1, "col": 4, "color": "green", "facing": "down" },
+
+    { "row": 2, "col": 1, "color": "red", "facing": "down" },
+    { "row": 2, "col": 2, "color": "blue", "facing": "down" },
+    { "row": 2, "col": 4, "color": "red", "facing": "down" },
+    { "row": 2, "col": 5, "color": "blue", "facing": "down" },
+
+    { "row": 3, "col": 1, "color": "yellow", "facing": "down" },
+    { "row": 3, "col": 5, "color": "red", "facing": "down" },
+
+    { "row": 4, "col": 1, "color": "yellow", "facing": "down" },
+    { "row": 4, "col": 3, "color": "green", "facing": "down" },
+    { "row": 4, "col": 5, "color": "blue", "facing": "down" },
+
+    { "row": 5, "col": 1, "color": "green", "facing": "down" },
+    { "row": 5, "col": 3, "color": "green", "facing": "down" },
+    { "row": 5, "col": 5, "color": "yellow", "facing": "down" }
+  ]
+}

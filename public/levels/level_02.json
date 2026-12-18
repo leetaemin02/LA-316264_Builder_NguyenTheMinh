@@ -1,0 +1,44 @@
+{
+  "id": "level_02",
+  "name": "Màn 2 · Mở lối",
+  "subtitle": "Cơ chế mới: Chắn đường & Thứ tự thoát",
+  "mechanicHint": "Xe bị chắn sẽ không thể chạy ra. Hãy dọn các xe chắn bên ngoài để mở đường!",
+  "rows": 5,
+  "cols": 5,
+  "trayCapacity": 7,
+  "walls": [
+    { "row": 0, "col": 0 },
+    { "row": 0, "col": 4 },
+    { "row": 0, "col": 2 },
+    { "row": 1, "col": 0 },
+    { "row": 1, "col": 4 },
+    { "row": 2, "col": 1 },
+    { "row": 2, "col": 3 },
+    { "row": 3, "col": 0 },
+    { "row": 3, "col": 4 },
+    { "row": 4, "col": 0 },
+    { "row": 4, "col": 4 },
+    { "row": 2, "col": 0 },
+    { "row": 2, "col": 4 }
+  ],
+  "crates": [],
+  "tunnels": [],
+  "cars": [
+    { "row": 0, "col": 1, "color": "blue", "facing": "up" },
+    { "row": 0, "col": 3, "color": "green", "facing": "up" },
+
+    { "row": 1, "col": 1, "color": "green", "facing": "up" },
+    { "row": 1, "col": 2, "color": "yellow", "facing": "up" },
+    { "row": 1, "col": 3, "color": "blue", "facing": "up" },
+
+    { "row": 2, "col": 2, "color": "yellow", "facing": "down" },
+
+    { "row": 3, "col": 1, "color": "red", "facing": "down" },
+    { "row": 3, "col": 2, "color": "blue", "facing": "down" },
+    { "row": 3, "col": 3, "color": "green", "facing": "down" },
+
+    { "row": 4, "col": 1, "color": "yellow", "facing": "down" },
+    { "row": 4, "col": 2, "color": "red", "facing": "down" },
+    { "row": 4, "col": 3, "color": "red", "facing": "down" }
+  ]
+}

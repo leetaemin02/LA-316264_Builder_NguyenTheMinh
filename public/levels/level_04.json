@@ -1,0 +1,71 @@
+{
+  "id": "level_04",
+  "name": "Màn 4 · Phá rào chắn",
+  "subtitle": "Cơ chế mới: Thùng gỗ chắn đường",
+  "mechanicHint": "Thùng gỗ sẽ giảm độ bền khi xe đứng ngay sát cạnh nó rời bãi. Vỡ thùng sẽ sinh ra 1 chiếc xe ẩn bên trong!",
+  "rows": 7,
+  "cols": 7,
+  "trayCapacity": 7,
+  "walls": [
+    { "row": 0, "col": 1 },
+    { "row": 0, "col": 5 },
+    { "row": 0, "col": 3 },
+    { "row": 1, "col": 1 },
+    { "row": 1, "col": 5 },
+    { "row": 2, "col": 3 },
+    { "row": 2, "col": 5 },
+    { "row": 3, "col": 3 },
+    { "row": 4, "col": 1 },
+    { "row": 4, "col": 5 },
+    { "row": 5, "col": 1 },
+    { "row": 5, "col": 5 },
+    { "row": 6, "col": 1 },
+    { "row": 6, "col": 3 },
+    { "row": 6, "col": 5 },
+    { "row": 6, "col": 6 }
+  ],
+  "crates": [
+    { "row": 4, "col": 2, "hp": 2, "car": { "color": "blue", "facing": "down" } },
+    { "row": 4, "col": 4, "hp": 2, "car": { "color": "blue", "facing": "down" } },
+    { "row": 3, "col": 5, "hp": 1, "car": { "color": "blue", "facing": "left" } }
+  ],
+"tunnels": [],
+"cars": [
+  { "row": 0, "col": 0, "color": "green",  "facing": "down" },
+  { "row": 0, "col": 2, "color": "yellow", "facing": "down" },
+  { "row": 0, "col": 4, "color": "orange", "facing": "down" },
+  { "row": 0, "col": 6, "color": "blue",   "facing": "down" },
+
+  { "row": 1, "col": 0, "color": "red",    "facing": "down" },
+  { "row": 1, "col": 2, "color": "blue",   "facing": "down" },
+  { "row": 1, "col": 3, "color": "green",  "facing": "down" },
+  { "row": 1, "col": 4, "color": "yellow", "facing": "down" },
+  { "row": 1, "col": 6, "color": "orange", "facing": "down" },
+
+  { "row": 2, "col": 0, "color": "yellow", "facing": "down" },
+  { "row": 2, "col": 1, "color": "blue",   "facing": "left" },
+  { "row": 2, "col": 2, "color": "orange", "facing": "down" },
+  { "row": 2, "col": 4, "color": "red",    "facing": "down" },
+  { "row": 2, "col": 6, "color": "green",  "facing": "down" },
+
+  { "row": 3, "col": 0, "color": "orange", "facing": "down" },
+  { "row": 3, "col": 1, "color": "green",  "facing": "left" },
+  { "row": 3, "col": 2, "color": "red",    "facing": "down" },
+  { "row": 3, "col": 4, "color": "blue",   "facing": "down" },
+  { "row": 3, "col": 6, "color": "yellow", "facing": "left" },
+
+  { "row": 4, "col": 0, "color": "blue",   "facing": "down" },
+  { "row": 4, "col": 3, "color": "yellow", "facing": "down" },
+  { "row": 4, "col": 6, "color": "red",    "facing": "up" },
+
+  { "row": 5, "col": 0, "color": "green",  "facing": "down" },
+  { "row": 5, "col": 2, "color": "orange", "facing": "down" },
+  { "row": 5, "col": 3, "color": "red",    "facing": "down" },
+  { "row": 5, "col": 4, "color": "green",  "facing": "down" },
+  { "row": 5, "col": 6, "color": "blue",   "facing": "up" },
+
+  { "row": 6, "col": 0, "color": "yellow", "facing": "down" },
+  { "row": 6, "col": 2, "color": "red",    "facing": "down" },
+  { "row": 6, "col": 4, "color": "orange", "facing": "down" }
+]
+}

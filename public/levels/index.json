@@ -1,0 +1,7 @@
+[
+  { "id": "level_01", "file": "level_01.json", "name": "Màn 1 · Khởi động" },
+  { "id": "level_02", "file": "level_02.json", "name": "Màn 2 · Mở lối" },
+  { "id": "level_03", "file": "level_03.json", "name": "Màn 3 · Đường hầm" },
+  { "id": "level_04", "file": "level_04.json", "name": "Màn 4 · Phá rào chắn" },
+  { "id": "level_05", "file": "level_05.json", "name": "Màn 5 · Giờ cao điểm" }
+]

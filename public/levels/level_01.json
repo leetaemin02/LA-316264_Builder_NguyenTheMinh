@@ -1,0 +1,44 @@
+{
+  "id": "level_01",
+  "name": "Màn 1 · Khởi động",
+  "subtitle": "Cơ chế: Ghép 3 xe cùng màu để dọn bãi",
+  "mechanicHint": "Chạm vào xe có đường chạy xuống lối thoát phía dưới. Gom đủ 3 xe cùng màu để xóa!",
+  "rows": 5,
+  "cols": 5,
+  "trayCapacity": 7,
+  "walls": [
+    { "row": 0, "col": 0 },
+    { "row": 0, "col": 4 },
+    { "row": 1, "col": 0 },
+    { "row": 1, "col": 4 },
+    { "row": 3, "col": 0 },
+    { "row": 3, "col": 4 },
+    { "row": 4, "col": 0 },
+    { "row": 4, "col": 4 },
+    { "row": 2, "col": 0 },
+    { "row": 2, "col": 4 }
+  ],
+  "crates": [],
+  "tunnels": [],
+  "cars": [
+    { "row": 0, "col": 1, "color": "blue", "facing": "up" },
+    { "row": 0, "col": 2, "color": "yellow", "facing": "up" },
+    { "row": 0, "col": 3, "color": "green", "facing": "up" },
+
+    { "row": 1, "col": 1, "color": "red", "facing": "up" },
+    { "row": 1, "col": 2, "color": "red", "facing": "up" },
+    { "row": 1, "col": 3, "color": "blue", "facing": "up" },
+
+    { "row": 2, "col": 1, "color": "green", "facing": "left" },
+    { "row": 2, "col": 2, "color": "yellow", "facing": "down" },
+    { "row": 2, "col": 3, "color": "red", "facing": "right" },
+
+    { "row": 3, "col": 1, "color": "red", "facing": "down" },
+    { "row": 3, "col": 2, "color": "blue", "facing": "down" },
+    { "row": 3, "col": 3, "color": "green", "facing": "down" },
+
+    { "row": 4, "col": 1, "color": "yellow", "facing": "down" },
+    { "row": 4, "col": 2, "color": "red", "facing": "down" },
+    { "row": 4, "col": 3, "color": "red", "facing": "down" }
+  ]
+}
